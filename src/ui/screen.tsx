@@ -113,7 +113,7 @@ export function Screen({ path }: { path: string }) {
         <div id="content" className="min-w-0" tabIndex={-1}>{content}</div>
       </div>
     </main>
-    <footer className="footer"><div className="wrap">{text("Независан бесплатан алат отвореног кода. Није званични есДневник.")} <a href="/THIRD-PARTY-NOTICES.txt">{text("Лиценце")}</a></div></footer>
+    <footer className="footer"><div className="wrap">{text("Независан бесплатан алат отвореног кода. Није званични есДневник.")} <a href="https://github.com/hitni-beleznik/hitni-beleznik" rel="noopener noreferrer">{text("Изворни код")}</a> · <a href="/THIRD-PARTY-NOTICES.txt">{text("Лиценце")}</a></div></footer>
     {toast && <div className="toast" role="status">{text(toast)}</div>}
   </>;
 }
