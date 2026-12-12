@@ -1,0 +1,32 @@
+{
+  "id": "/t/",
+  "name": "Хитни бележник",
+  "short_name": "Бележник",
+  "description": "Евиденција часова, изостанака и оцена на уређају.",
+  "lang": "sr-Cyrl",
+  "start_url": "/t/",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#2b4fc7",
+  "background_color": "#ffffff"
+}
